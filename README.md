@@ -33,7 +33,7 @@ conda activate protdpo
 pip install -r requirements.txt
 ```
 
-Reproduction (Key Results)
+## Reproduction (Key Results)
 We provide processed logs in data/processed/ so you can reproduce the main figures instantly on a CPU:
 
 Figure 2: Dynamics Decoupling
@@ -56,7 +56,7 @@ Figure 5: Ablation Study
 python visualization/figure5.py
 ```
 
-Training (Computational Warning)
+## Training (Computational Warning)
 Note: Training the Discrete Diffusion DiT from scratch requires 4x NVIDIA A100 (80GB) GPUs and ~72 hours. For review purposes, we strongly recommend using the reproduction scripts above.
 
 To launch training (if hardware allows):
@@ -65,7 +65,7 @@ python src/training/train_dpo_universal.py --task structure
 python src/training/train_dpo_universal.py --task solubility
 ```
 
-License
+## License
 This project is licensed under the MIT License.
 
 
