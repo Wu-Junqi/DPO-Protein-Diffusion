@@ -57,7 +57,7 @@ python visualization/figure5.py
 ```
 
 ## Training (Computational Warning)
-Note: Training the Discrete Diffusion DiT from scratch requires 4x NVIDIA A100 (80GB) GPUs and ~72 hours. For review purposes, we strongly recommend using the reproduction scripts above.
+Note: Training the Discrete Diffusion DiT from scratch requires NVIDIA 4090 (24GB) GPU. For review purposes, we strongly recommend using the reproduction scripts above.
 
 To launch training (if hardware allows):
 ```
