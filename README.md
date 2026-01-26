@@ -2,7 +2,7 @@
 
 **Official implementation for KDD 2026 (AI for Sciences Track) submission.**
 
-(assets/main_diagram.png)](assets/main_diagram.pdf)
+[![Teaser](assets/main_diagram.png)](assets/main_diagram.pdf)
 
 > **main_diagram**: **(A) Minimalist Alignment Protocol.** We employ a streamlined discrete diffusion pipeline with offline DPO and deterministic oracles. **(B) Dynamics Decoupling.** Our trajectory analysis reveals that structural restoration (Fast) and property optimization (Slow) operate on distinct timescales.
 
