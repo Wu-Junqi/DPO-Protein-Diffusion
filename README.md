@@ -1,4 +1,4 @@
-# Decoupling Structure and Property in Discrete Protein Diffusion: Alignment Dynamics and Collapse Mechanisms
+# The Hallucination Gap: Dissecting Structural Collapse and Symmetrical Deception in Discrete Protein Diffusion
 
 **Official implementation for KDD 2026 (AI for Sciences Track) submission.**
 
